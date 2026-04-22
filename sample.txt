@@ -1,0 +1,39 @@
+RAG stands for Retrieval Augmented Generation.
+It is a technique used with large language models.
+RAG helps models answer questions more accurately.
+The model retrieves relevant information before answering.
+
+A RAG system usually has three main components.
+The first component is a document store.
+The document store contains text data.
+This data can come from files or databases.
+
+The second component is an embedding model.
+Embeddings convert text into numeric vectors.
+These vectors represent the meaning of the text.
+Similar text will have similar vectors.
+
+The third component is a vector database.
+FAISS is a popular vector database.
+FAISS is fast and works well on CPU.
+It is commonly used for similarity search.
+
+Chunking is an important step in RAG.
+Large documents are split into smaller chunks.
+Each chunk is embedded separately.
+This improves retrieval accuracy.
+
+When a user asks a question, it is also embedded.
+The system compares the query embedding to stored embeddings.
+The most similar chunks are retrieved.
+These chunks are called the context.
+
+The context is sent to the language model.
+The language model generates an answer.
+The answer is based only on the retrieved context.
+This reduces hallucinations.
+
+RAG is useful for enterprise applications.
+It is used in chatbots and document search.
+RAG allows models to use private data.
+This makes AI systems more reliable.
